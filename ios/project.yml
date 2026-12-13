@@ -54,7 +54,7 @@ targets:
         NSCameraUsageDescription: LOCALINK utilise l'appareil photo pour scanner le QR code d'un autre téléphone.
         NSLocalNetworkUsageDescription: LOCALINK cherche les téléphones à proximité sur votre réseau pour leur envoyer vos fichiers en direct.
         NSBonjourServices: [_localink._tcp]
-        LocalinkServerURL: https://localink-cb296cd42039.herokuapp.com
+        LocalinkServerURL: https://localink-88b3.onrender.com
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.maxlestage.localink

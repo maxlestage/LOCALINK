@@ -9,7 +9,7 @@ struct RemoteShares: Sendable {
     /// The server named in Info.plist (`LocalinkServerURL`).
     static var shared: RemoteShares {
         let raw = Bundle.main.object(forInfoDictionaryKey: "LocalinkServerURL") as? String
-        let url = raw.flatMap(URL.init(string:)) ?? URL(string: "https://localink-cb296cd42039.herokuapp.com")!
+        let url = raw.flatMap(URL.init(string:)) ?? URL(string: "https://localink-88b3.onrender.com")!
         return RemoteShares(api: ShareAPI(baseURL: url))
     }
 
